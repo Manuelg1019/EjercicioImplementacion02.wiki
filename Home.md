@@ -26,8 +26,8 @@ RELACIONES
 
 la clase principal es Canal
 
-la relación entre canal y plataforma => agregación
-la relación entre canal y streamer => composición
-la relación entre canal y stream => agregación
-la relación entre canal y categoría => agregación
-la relación entre streamer y stream => composición
+la relación entre canal y plataforma => agregación                                                   
+la relación entre canal y streamer => composición                                        
+la relación entre canal y stream => agregación                                     
+la relación entre canal y categoría => agregación                                      
+la relación entre streamer y stream => composición                                    
