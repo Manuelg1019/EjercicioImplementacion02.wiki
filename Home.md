@@ -21,3 +21,13 @@ Temas: se refiere a temas o asuntos específicos que se tratan durante la emisi�
 
 Imagen: representación visual, normalmente en forma de archivo gráfico, utilizada para identificar visualmente una categoría específica.
 
+
+RELACIONES 
+
+la clase principal es Canal
+
+la relación entre canal y plataforma => agregación
+la relación entre canal y streamer => composición
+la relación entre canal y stream => agregación
+la relación entre canal y categoría => agregación
+la relación entre streamer y stream => composición
